@@ -7,7 +7,9 @@
       "Bash(python src/data_generator.py:*)",
       "Bash(pip install:*)",
       "Bash(python3 -m pip install:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)"
     ]
   }
 }

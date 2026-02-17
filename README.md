@@ -8,6 +8,9 @@ Iowa State University | Expected Graduation: Spring 2026
 [![Email](https://img.shields.io/badge/Email-Contact-red)](mailto:vsingireddy.work@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Projects-green)](https://github.com/VennelaCodes/Projects)
 
+> **🌐 All projects are deployment-ready with live demo capabilities!**
+> See [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md) for step-by-step instructions to deploy online.
+
 ---
 
 ## 👋 About Me
@@ -228,6 +231,41 @@ I'm actively seeking **Data Analyst** and **Data Engineer** opportunities for Su
 
 ---
 
+## 🚀 Deployment
+
+### Deploy Your Portfolio Online (35 minutes)
+
+All projects are ready for cloud deployment! Deploy them to showcase live demos to recruiters:
+
+**Quick Deploy Guide:**
+
+1. **Sales Dashboard** → Deploy to [Render](https://render.com) (FREE)
+   - Interactive dashboard with real-time KPIs
+   - Filter by date, region, category
+   - **Live Demo**: Your deployed URL here
+
+2. **ML API** → Deploy to [Render](https://render.com) (FREE)
+   - REST API for churn predictions
+   - Test with live customer data
+   - **Live API**: Your deployed URL here
+
+3. **SQL Demo** → Deploy to [Render](https://render.com) (FREE)
+   - Interactive query interface
+   - Click queries to see SQL & results
+   - **Live Demo**: Your deployed URL here
+
+**📘 Complete deployment instructions: [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md)**
+
+### Why Deploy?
+
+- ✅ **Stand out**: 90% of candidates only have code on GitHub
+- ✅ **Live demos**: Show don't tell in interviews
+- ✅ **Proof of skills**: Full-stack deployment experience
+- ✅ **Easy sharing**: Send links to recruiters
+- ✅ **Zero cost**: All deployments use free tiers
+
+---
+
 ## 📝 Project Setup Instructions
 
 Each project includes:
@@ -235,9 +273,10 @@ Each project includes:
 - Complete, runnable code
 - Sample data or data generators
 - Installation instructions
+- Deployment configurations
 - Usage examples
 
-### Quick Start
+### Quick Start (Local)
 ```bash
 # Clone this repository
 git clone https://github.com/VennelaCodes/Projects.git
@@ -247,6 +286,12 @@ cd Projects
 cd 01-Sales-Analytics-Dashboard
 
 # Follow project-specific README for setup
+```
+
+### Quick Deploy (Online)
+```bash
+# See DEPLOYMENT_GUIDE.md for detailed steps
+# Each project deploys in ~10 minutes to Render/Railway
 ```
 
 ---

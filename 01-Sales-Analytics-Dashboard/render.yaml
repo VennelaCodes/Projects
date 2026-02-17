@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: sales-analytics-dashboard
+    env: python
+    region: oregon
+    plan: free
+    buildCommand: pip install -r requirements.txt && python src/data_generator.py && python src/data_processor.py
+    startCommand: python src/dashboard.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0

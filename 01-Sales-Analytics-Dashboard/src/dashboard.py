@@ -294,12 +294,18 @@ def update_dashboard(start_date, end_date, region, category):
 
 
 if __name__ == '__main__':
+    import os
+
     print("\n" + "=" * 60)
     print("Sales Analytics Dashboard")
     print("=" * 60)
     print("\nStarting server...")
-    print("Dashboard will be available at: http://localhost:8050")
+
+    port = int(os.environ.get('PORT', 8050))
+    debug = os.environ.get('DEBUG', 'True').lower() == 'true'
+
+    print(f"Dashboard will be available at: http://0.0.0.0:{port}")
     print("\nPress Ctrl+C to stop the server")
     print("=" * 60 + "\n")
 
-    app.run_server(debug=True, host='0.0.0.0', port=8050)
+    app.run_server(debug=debug, host='0.0.0.0', port=port)
