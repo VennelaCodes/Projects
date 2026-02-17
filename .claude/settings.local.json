@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(open:*)",
+      "Bash(git remote add:*)",
+      "Bash(git config:*)",
+      "Bash(python src/data_generator.py:*)",
+      "Bash(pip install:*)",
+      "Bash(python3 -m pip install:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
