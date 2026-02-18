@@ -9,7 +9,9 @@
       "Bash(python3 -m pip install:*)",
       "Bash(git add:*)",
       "Bash(git commit:*)",
-      "Bash(git push:*)"
+      "Bash(git push:*)",
+      "Bash(git branch:*)",
+      "Bash(brew install:*)"
     ]
   }
 }
